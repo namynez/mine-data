@@ -1,0 +1,10 @@
+{
+ "voices": [
+  {
+   "id": "8523",
+   "name": "8523 학습",
+   "path": "voices/8523/voice.json",
+   "sha256": "d1abd624a3ffac7d652da72d255459c1ea4e81da3bf6f26fdb7eac282a50761f"
+  }
+ ]
+}

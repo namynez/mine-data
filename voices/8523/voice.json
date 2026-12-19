@@ -1,0 +1,66 @@
+{
+ "name": "8523 학습",
+ "id": "8523",
+ "engine": "xtts_v2",
+ "format": "gpt16",
+ "about": "XTTS v2 의 GPT 부분을 8523 녹음(11,997개, 약 9시간)으로 다시 학습 (3바퀴, step 5862, 시험 loss 2.132). 나머지(소리 만드는 부분)는 기본 XTTS v2 그대로.",
+ "base": "coqui/XTTS-v2",
+ "checkpoint": {
+  "file": "gpt16.pth",
+  "size": 882137995,
+  "sha256": "d1abd624a3ffac7d652da72d255459c1ea4e81da3bf6f26fdb7eac282a50761f",
+  "parts": [
+   {
+    "name": "gpt16.pth.part01",
+    "size": 99614720,
+    "sha256": "506eb7ba3df526af55be977eea576e369171ff5df246ba895e109b21d85fbbd8"
+   },
+   {
+    "name": "gpt16.pth.part02",
+    "size": 99614720,
+    "sha256": "56a316344bb8d2d26b835eac3803e2abbdd7e36a1fe0cae8e64ea3da8edb8552"
+   },
+   {
+    "name": "gpt16.pth.part03",
+    "size": 99614720,
+    "sha256": "a5119e6724ef595c0dcbd5c751be948244b2df62f89b3ef8ae681c0ce943cc13"
+   },
+   {
+    "name": "gpt16.pth.part04",
+    "size": 99614720,
+    "sha256": "5cf1c5bb4c5af33b16d449896cd45d417a047f5bf710efb90ed68f2c4956486b"
+   },
+   {
+    "name": "gpt16.pth.part05",
+    "size": 99614720,
+    "sha256": "0a6ac78269c205a8e39879ee9b5219b19d4cb823f3f69e2e6e80670f727918d6"
+   },
+   {
+    "name": "gpt16.pth.part06",
+    "size": 99614720,
+    "sha256": "4bdd6ade78b9fcd3969e8f8cb9c3090daa55b44e4380c92fde02fc1667849da8"
+   },
+   {
+    "name": "gpt16.pth.part07",
+    "size": 99614720,
+    "sha256": "3db286bc3b7884a7843d572ba75d69946c2f8604e425a3179ca6a6e639a7e1a1"
+   },
+   {
+    "name": "gpt16.pth.part08",
+    "size": 99614720,
+    "sha256": "7fb8caa28445eef4127e574a5aadc377a6b3e84c626aa805a09a44683972f029"
+   },
+   {
+    "name": "gpt16.pth.part09",
+    "size": 85220235,
+    "sha256": "0ac678d301fb8611119dab7f3362cad450d7ab08e5ec0d4398447f077a795cfc"
+   }
+  ]
+ },
+ "ref": {
+  "file": "ref.wav",
+  "size": 3399686,
+  "sha256": "f227ab456527b4e27ceafb438a579ebc8a0c5bb186fa835ebb66fb9d39682a85"
+ },
+ "made": "2026-12-19"
+}
